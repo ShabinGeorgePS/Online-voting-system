@@ -1,0 +1,393 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top left, #1a002b, #000000);
+  color: #ffffff;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #ffffff;
+  text-shadow: 0 0 8px rgba(255, 77, 141, 0.5);
+}
+
+a {
+  text-decoration: none;
+  color: #ff66ff;
+  transition: 0.3s;
+}
+
+a:hover {
+  color: #66aaff;
+  text-shadow: 0 0 8px rgba(102, 170, 255, 0.7);
+}
+
+button,
+.MuiButton-root {
+  border: none !important;
+  color: white !important;
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(124, 77, 255, 0.4);
+}
+
+button:hover,
+.MuiButton-root:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(255, 0, 204, 0.6), 0 0 30px rgba(153, 0, 255, 0.6);
+}
+
+.MuiButton-outlined,
+.btn-outlined {
+  background: none !important;
+  border: 2px solid #eebdcf !important;
+  color: #eebdcf !important;
+  border-radius: 30px !important;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.MuiButton-outlined:hover,
+.btn-outlined:hover {
+  background: rgba(255, 77, 141, 0.1) !important;
+  border-color: #ff66a6 !important;
+  box-shadow: 0 6px 20px rgba(255, 77, 141, 0.5);
+}
+
+.MuiPaper-root,
+.card,
+.auth-card,
+.homepage-card {
+  background: rgba(28, 8, 61, 0.85);
+  border: 1px solid rgba(255, 77, 141, 0.25);
+  border-radius: 16px;
+  box-shadow: 0 6px 25px rgba(255, 77, 141, 0.25);
+  padding: 30px 40px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.MuiPaper-root:hover,
+.card:hover,
+.auth-card:hover,
+.homepage-card:hover {
+  border-color: rgba(255, 77, 141, 0.6);
+  box-shadow: 0 8px 30px rgba(255, 77, 141, 0.4);
+  transform: translateY(-4px);
+}
+
+.create-poll-card {
+  padding: 40px 50px;
+  max-width: 800px;
+  margin: 2rem auto;
+}
+
+.create-poll-card h2 {
+  margin-bottom: 1rem;
+}
+
+.create-poll-card h3 {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  color: #cfd8dc;
+  font-weight: 600;
+  text-align: left;
+}
+
+.gradient-text,
+.MuiTypography-root.gradient-text {
+  font-weight: bold;
+  background: linear-gradient(135deg, #eebdcf, #7c4dff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 10px rgba(255, 77, 141, 0.5);
+}
+
+input,
+.MuiInputBase-root,
+.MuiOutlinedInput-root {
+  background: rgba(255, 255, 255, 0.1) !important;
+  color: white !important;
+  border-radius: 8px !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  transition: all 0.3s ease !important;
+}
+
+.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: #ff4d8d !important;
+  box-shadow: 0 0 15px 3px rgba(255, 77, 141, 0.4) !important;
+  outline: none !important;
+}
+
+
+.MuiAlert-root,
+.alert {
+  border-radius: 8px;
+  font-weight: bold;
+  background: rgba(255, 77, 141, 0.1);
+  color: #ff4d8d;
+  box-shadow: 0 2px 10px rgba(255, 77, 141, 0.3);
+}
+
+.MuiToolbar-root {
+  display: flex;
+  justify-content: space-between !important;
+}
+
+.MuiAppBar-root {
+  background: rgba(10, 10, 30, 0.9) !important;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6) !important;
+}
+
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ff00cc;
+  text-shadow: 0 0 10px #ff00cc, 0 0 20px #9900ff;
+}
+
+.nav-links a {
+  color: white;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ff00cc;
+  text-shadow: 0 0 10px #ff00cc, 0 0 20px #9900ff;
+}
+
+.hero {
+  background: rgba(15, 5, 30, 0.9);
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+  margin: 50px auto;
+  max-width: 900px;
+  border-radius: 20px;
+  box-shadow: 0 0 40px rgba(255, 0, 204, 0.3);
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  font-weight: bold;
+  background: linear-gradient(135deg, #ff4d8d, #7c4dff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 15px #ff00cc, 0 0 25px #9900ff;
+}
+
+.hero button,
+.hero a {
+  background: linear-gradient(90deg, #ff00cc, #9900ff);
+  border: none !important;
+  color: white !important;
+  font-weight: bold;
+  padding: 12px 30px;
+  border-radius: 30px;
+  margin: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 20px rgba(255, 0, 204, 0.5);
+}
+
+.hero button:hover,
+.hero a:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(255, 0, 204, 0.8), 0 0 35px rgba(153, 0, 255, 0.8);
+}
+
+.role-selector {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.role-button {
+  padding: 10px 20px;
+  border: 1px solid transparent;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.role-button.voter.active {
+  background: linear-gradient(135deg, #ff0f67, #fb4b3b) !important;
+  box-shadow: 0 0 15px rgba(255, 77, 141, 0.6);
+}
+
+.role-button.creator.active {
+  background: linear-gradient(135deg, #7c4dff, #4d73ff) !important;
+  box-shadow: 0 0 15px rgba(124, 77, 255, 0.6);
+} */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* === GLOBAL RESET === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* === BACKGROUND === */
+body {
+  background: url("https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0") no-repeat center center fixed;
+  background-size: cover;
+  color: #ffffff;
+  min-height: 100vh;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Dark overlay */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 0, 30, 0.65);
+  z-index: -1;
+}
+
+/* === HEADINGS === */
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #ffffff;
+  text-shadow: 0 0 10px rgba(102, 0, 255, 0.6);
+}
+
+/* === LINKS === */
+a {
+  text-decoration: none;
+  color: #a7a9ff;
+  transition: 0.3s;
+}
+
+a:hover {
+  color: #d08cff;
+  text-shadow: 0 0 8px rgba(208, 140, 255, 0.8);
+}
+
+/* === GLOBAL BUTTONS === */
+button,
+.MuiButton-root {
+  border: none !important;
+  color: white !important;
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  /* background: linear-gradient(135deg, #2196f3, #9c27b0) !important; */
+  /* Blue → Purple */
+  box-shadow: 0 4px 15px rgba(156, 39, 176, 0.4);
+}
+
+button:hover,
+.MuiButton-root:hover {
+  transform: scale(1.07);
+  box-shadow: 0 0 25px rgba(156, 39, 176, 0.7), 0 0 35px rgba(33, 150, 243, 0.6);
+}
+
+/* === OUTLINED BUTTONS === */
+.MuiButton-outlined,
+.btn-outlined {
+  background: none !important;
+  border: 2px solid #9c27b0 !important;
+  color: #9c27b0 !important;
+  border-radius: 30px !important;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.MuiButton-outlined:hover,
+.btn-outlined:hover {
+  background: rgba(156, 39, 176, 0.1) !important;
+  border-color: #2196f3 !important;
+  box-shadow: 0 6px 20px rgba(33, 150, 243, 0.5);
+}
+
+/* === CARD / FORM === */
+.card,
+.auth-card {
+  background: rgba(25, 0, 60, 0.85);
+  border: 1px solid rgba(156, 39, 176, 0.3);
+  border-radius: 20px;
+  box-shadow: 0 6px 25px rgba(33, 150, 243, 0.2);
+  padding: 35px 45px;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.card:hover,
+.auth-card:hover {
+  border-color: rgba(156, 39, 176, 0.6);
+  box-shadow: 0 8px 30px rgba(156, 39, 176, 0.4);
+  transform: translateY(-4px);
+}
+
+/* === INPUTS === */
+input {
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  border-radius: 10px;
+  padding: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+input:focus {
+  border-color: #9c27b0;
+  box-shadow: 0 0 12px rgba(156, 39, 176, 0.8);
+  outline: none;
+}
+
+/* === NAVBAR === */
+.MuiToolbar-root {
+  display: flex;
+  justify-content: space-between !important;
+}
+
+.MuiAppBar-root {
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.6) !important;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ffffff;
+  text-shadow: 0 0 10px #2196f3, 0 0 15px #9c27b0;
+}

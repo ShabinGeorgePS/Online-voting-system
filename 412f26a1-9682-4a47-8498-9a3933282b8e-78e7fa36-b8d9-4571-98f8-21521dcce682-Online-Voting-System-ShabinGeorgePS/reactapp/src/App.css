@@ -1,0 +1,201 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle at top left, #1a002b, #000000);
+    color: white;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+a {
+    text-decoration: none;
+    color: #ff66ff;
+    transition: 0.3s;
+}
+
+
+
+button {
+    background: linear-gradient(135deg, #ff00cc, #9900ff);
+    border: none;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 30px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(255, 0, 204, 0.6), 0 0 30px rgba(153, 0, 255, 0.6);
+}
+
+.card,
+.auth-card {
+    background: rgba(28, 8, 61, 0.85);
+    border: 1px solid rgba(255, 77, 141, 0.2);
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(124, 77, 255, 0.2);
+    padding: 30px 40px;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.card:hover,
+.auth-card:hover {
+    border-color: rgba(255, 77, 141, 0.6);
+    box-shadow: 0 6px 25px rgba(255, 77, 141, 0.4);
+    transform: translateY(-4px);
+}
+
+.alert {
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+input {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    border-radius: 8px;
+    padding: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    border-color: #eebdcf;
+    box-shadow: 0 0 8px rgba(255, 77, 141, 0.8);
+    outline: none;
+}
+
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+} */
+
+
+/* === GLOBAL STYLES === */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: url("https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0") no-repeat center center fixed;
+    background-size: cover;
+    color: white;
+    min-height: 100vh;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* Dark overlay to improve readability */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(10, 0, 20, 0.6);
+    z-index: -1;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+/* === LINKS === */
+a {
+    text-decoration: none;
+    color: #ff66ff;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #66aaff;
+}
+
+/* === BUTTONS === */
+button {
+    background: linear-gradient(135deg, #ff00cc, #9900ff);
+    border: none;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 30px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(255, 0, 204, 0.6), 0 0 30px rgba(153, 0, 255, 0.6);
+}
+
+/* === CARD / FORM STYLING === */
+.card,
+.auth-card {
+    background: rgba(28, 8, 61, 0.85);
+    border: 1px solid rgba(255, 77, 141, 0.2);
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(124, 77, 255, 0.2);
+    padding: 30px 40px;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.card:hover,
+.auth-card:hover {
+    border-color: rgba(255, 77, 141, 0.6);
+    box-shadow: 0 6px 25px rgba(255, 77, 141, 0.4);
+    transform: translateY(-4px);
+}
+
+/* === ALERT === */
+.alert {
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* === INPUTS === */
+input {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    border-radius: 8px;
+    padding: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    border-color: #eebdcf;
+    box-shadow: 0 0 8px rgba(255, 77, 141, 0.8);
+    outline: none;
+}
+
+/* === CONTAINER === */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+}
